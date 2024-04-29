@@ -1,5 +1,5 @@
 TASK:
-You are tasked with integrating the QuickBooks API into an existing software application to retrieve all transactions. QuickBooks provides a RESTful API that allows developers to interact with QuickBooks Online data( https://quickbooks.intuit.com/ ).
+You are tasked with integrating the QuickBooks API into an existing software application to retrieve all **reports**. QuickBooks provides a RESTful API that allows developers to interact with QuickBooks Online data( https://quickbooks.intuit.com/ ).
 
  
 
